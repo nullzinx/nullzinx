@@ -6,7 +6,6 @@
 # `nullzinx`
 
 
-*Building tools. Exploring systems. Learning by doing.*
 
 <p>
   <a href="https://github.com/nullzinx">
@@ -57,9 +56,3 @@ I started coding in Lua at 11. By 12, I had discovered NoSQL injection and XSS v
 Since then, I've continued exploring software development and cybersecurity through hands-on projects and independent study.
 
 ---
-
-<div align="center">
-
-*`learning by building · understanding by exploring`*
-
-</div>
